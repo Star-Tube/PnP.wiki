@@ -7,7 +7,7 @@ So you want to make something for PnW? Using this package you should be able to 
 ## Table of Contents
 
 * [Installation](#Installation)
-* fred
+* [Usage](#Usage)
 
 
 ## Installation
